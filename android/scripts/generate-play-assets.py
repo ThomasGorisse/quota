@@ -119,7 +119,7 @@ TAGLINE = "Claude and Codex limits on your home screen"
 def feature_graphic(w: int = 1024, h: int = 500) -> Image.Image:
     """Mark at left, wordmark and one-line tagline to its right, on the dark field.
 
-    [TAGLINE] says the same thing as `play/listing/en-US/short-description.txt`. It is
+    [TAGLINE] says the same thing as `play/listing/en-US/short_description.txt`. It is
     one line by contract, so the size is *fitted* to the column rather than guessed:
     the first draft guessed, and the sentence ran off the right edge of the 1024 px
     canvas — which no amount of looking at the code, as opposed to the picture, catches.
