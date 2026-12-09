@@ -117,6 +117,7 @@ collector generates on first run and prints as a pairing URL `https://<host>/#t=
 | `worker/` | Cloudflare Worker (TypeScript), KV namespace `QUOTA` |
 | `web/` | Dashboard, static, served by the worker at `/` |
 | `android/` | Compose app + Glance widget, package `com.gorisse.thomas.quota` |
+| `ios/` | SwiftUI app, WidgetKit widgets and Apple Watch app |
 | `trmnl/` | Liquid template for the TRMNL plugin, plus `setup.sh` to provision it |
 | `tools/` | `build-collector-zip.sh` rebuilds everything `web/downloads/` serves |
 | `docs/` | Design tokens, decisions |
@@ -126,5 +127,3 @@ collector generates on first run and prints as a pairing URL `https://<host>/#t=
 Public setup: https://quota.sceneview.dev/setup.html — one prompt, with the zip as fallback.
 Rebuild the downloads after touching `collector/` or `trmnl/`:
 `bash tools/build-collector-zip.sh` (reproducible; an unchanged collector produces no diff).
-
-See [the complete platform handoff](docs/RELEASE-2026-09-11.md) for all original target devices and verified release state.

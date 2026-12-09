@@ -1,5 +1,4 @@
 > Updated 11 September 2026: historical checklist below contains completed setup steps.
-> See [current platform/release state](../../docs/RELEASE-2026-09-11.md) before acting.
 > Quota’s hosted setup is https://quota.sceneview.dev/setup.html; the GitHub repository is private.
 > Disconnecting a client does not delete relay data. Snapshots expire seven days after the
 > last ingest and history after 24 hours. Store descriptions must match the public privacy policy.
@@ -166,8 +165,8 @@ Keep that paragraph and the button's wording in step: the form is checked agains
 play/
   listing/en-US/
     title.txt              "Quota — AI usage at a glance"   (28 / 30 chars)
-    short-description.txt                                    (78 / 80)
-    full-description.txt                                     (2 467 / 4 000)
+    short_description.txt                                    (78 / 80)
+    full_description.txt                                     (2 467 / 4 000)
     icon.png               512x512
     feature-graphic.png    1024x500
   screenshots/phone/
